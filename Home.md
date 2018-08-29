@@ -14,7 +14,9 @@ The intention of these methods was to make it run quick, and I remember at the v
 
 ## Processing a frame
 
-#### start
+When changing the parameters exposure, temperature, dark/light strength/range, lighten and profile, in background some matrices were created and precalculated. So rendering the frame can be faster, because only the matrices have to be applied.
+
+#### start of processing
 `applyProcessingObject()`
 
 1. shadows and highlights... (just remembered there is actually a big problem in the implmentation)
