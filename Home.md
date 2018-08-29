@@ -14,7 +14,6 @@ The intention of these methods was to make it run quick, and I remember at the v
 
 ## Processing a frame
 
-(I have missed out some stuff that has been recently added by masc, because I might describe it wrong)
 #### start
 `applyProcessingObject()`
 
