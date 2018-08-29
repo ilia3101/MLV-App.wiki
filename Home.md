@@ -1,0 +1,42 @@
+Welcome to the MLV-App wiki!
+
+Here we will try to write down how we realized the key features of MLV App.
+
+# Processing pipeline
+Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
+
+This use of 16 bit integers only causes a huge amount of difficulties with not clipping things, and is why developing new features like highlights and shadows got difficult (also why I did it wrong - did not want to clip stuff - more on this later). However all the processing features I created never ever clipped anything [1], so it's the same result as if it was done in floats... just more difficult to program new features.
+
+1. well, almost - information could still be lost if no tonemapping enabled, exposure increased followed by saturation reduction
+
+The intention of these methods was to make it run quick, and I remember at the very start (back in early 2017), I could get one frame processed in 40ms on one thread. Not sure if it was ever that fast by the time it got a GUI.
+
+
+## Processing a frame
+
+(I have missed out some stuff that has been recently added by masc, because I might describe it wrong)
+#### start
+`applyProcessingObject()`
+
+1. shadows and highlights... (just remembered there is actually a big problem in the implmentation)
+Done on debayered raw image before black/white level correction and exposure (this is the problem)
+
+`applyProcessingObject()` calls `apply_processing_object()` split in to threads
+
+2. Black and white level correction (look up table)
+3. Matrix (does white balance, no camera matrix stuff) - there are some variables to realize contrast and clarity. This work exactly like highlights/shadows but:
+- contrast: combines shadows(-)/highlights(+) with no blurred picture
+- clarity: combines contrast(+) and shadows(+)/highlights(-)
+4. Gamma through lookup table, gamma look up table also has exposure and tonemap function applied in it all in one go (so highlight data won't get clipped before tonemapping)
+5. Highlight reconstruction done same time as the matrix. That works by reconstructing the green channel at the point where it was clipped. 
+For dual iso clips, this "normal" highlight reconstruction does not work, because the "highestgreen" is lower than expected - and can be different in each frame. I implemented a special dual iso highlight reconstruction version: the first thing is to find this value by searching for the highest peak in green channel. That does not always work well (it would work perfectly as single thread) and is very slow :(
+Another try was to live without highestgreen finding and not just to filter this value - to filter more high green values. Pink highlights are gone, but e.g. pink flowers too. -> Commented out.
+6. For the linear gradient a second layer is calculated, using a modified copy of the matrices. Only the visible part is calculated, for speed reasons. Using a mask the gradient layer is applied on the main picture.
+7. Saturation using some weird algorithm Ilia came up with that seemed quick, also using strange lookup tables. Vibrance works exactly like saturation, but calculates RGB to (H)S(V) (S channel only) to be able to set saturation in dependency to saturation already being there. The less saturation there was before, the more saturation will be after applying vibrance.
+8. Contrast look up table
+9. if enabled, conversion to ycbcr through some lookup tables
+10. Sharpening, on all channels if rgb, or on just Y channel if ycbcr
+11. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
+12. convert back to rgb from ycbcr
+13. LUT applied
+14. neural network filter applied
