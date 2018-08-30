@@ -7,7 +7,7 @@ Almost everything in processing is done through 65535-long lookup tables for mor
 
 This use of 16 bit integers only causes a huge amount of difficulties with not clipping things, and is why developing new features like highlights and shadows got difficult (also why I did it wrong - did not want to clip stuff - more on this later). However all the processing features I created never ever clipped anything [1], so it's the same result as if it was done in floats... just more difficult to program new features.
 
-1. well, almost - information could still be lost if no tonemapping enabled, exposure increased followed by saturation reduction
+1. well, almost - information could still be lost if no tonemapping enabled, exposure increased followed by saturation reduction. There are probably a few other minor ways to lose some information.
 
 The intention of these methods was to make it run quick, and I remember at the very start (back in early 2017), I could get one frame processed in 40ms on one thread. Not sure if it was ever that fast by the time it got a GUI.
 
@@ -19,7 +19,7 @@ When changing the parameters exposure, temperature, dark/light strength/range, l
 #### start of processing
 `applyProcessingObject()`
 
-1. shadows and highlights... (just remembered there is actually a big problem in the implmentation)
+1. shadows and highlights... (just remembered there is actually a big problem in the implementation)
 Done on debayered raw image before black/white level correction and exposure (this is the problem)
 
 `applyProcessingObject()` calls `apply_processing_object()` split in to threads
