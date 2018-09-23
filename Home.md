@@ -75,7 +75,7 @@ Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Loo
 Aliasing Minimization and Zipper Elimination. Looks best mostly.
 
 # 4. Edit Area
-## 4.1 RAW Corrections
+## 4.1 RAW Correction
 ### Enable RAW Correction
 Switch the whole RAW Correction block on/off.
 ### Darkframe Subtraction
