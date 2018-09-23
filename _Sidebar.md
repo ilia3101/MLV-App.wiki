@@ -7,4 +7,20 @@
 
 [4. Edit Area](https://github.com/ilia3101/MLV-App/wiki#4-edit-area)
 
+[4.1 RAW Correction](https://github.com/ilia3101/MLV-App/wiki#41-raw-correction)
+
+[4.2 Cut In & Cut Out](https://github.com/ilia3101/MLV-App/wiki#42-cut-in--cut-out)
+
+[4.3 Processing](https://github.com/ilia3101/MLV-App/wiki#43-processing)
+
+[4.4 Details](https://github.com/ilia3101/MLV-App/wiki#44-details)
+
+[4.5 Linear Gradient](https://github.com/ilia3101/MLV-App/wiki#45-linear-gradient)
+
+[4.6 LUT](https://github.com/ilia3101/MLV-App/wiki#46-lut)
+
+[4.7 Filter](https://github.com/ilia3101/MLV-App/wiki#47-filter)
+
+[4.8 Transformation](https://github.com/ilia3101/MLV-App/wiki#48-transformation)
+
 [5. Processing Pipeline](https://github.com/ilia3101/MLV-App/wiki#5-processing-pipeline)
