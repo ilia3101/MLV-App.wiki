@@ -1,6 +1,6 @@
 Welcome to the MLV-App wiki!
 
-Here we will try to write down how we realized the key features of MLV App.
+Here we will try to write down a kind of user manual and how we realized the key features of MLV App.
 
 # 1. Definitions
 ## Session
