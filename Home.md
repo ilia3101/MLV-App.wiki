@@ -96,12 +96,22 @@ Use this "On" to switch Dual ISO processing on. _Note: the calculation is very t
 Adjust the RAW Black Level if it was not correct in the metadata (mostly it is). If this parameter is wrong, picture shadows get pink or green.
 
 ### RAW White Level
-Adjust the RAW White Level if it was not correct in the metadata. If "Highlight Reconstruction" does not work, mostly RAW White Level is set wrong.
+Adjust the RAW White Level if it was not correct in the metadata. If "Highlight Reconstruction" does not work, mostly RAW White Level is set wrong and has to be corrected (lowered).
 
 ## Cut In & Cut Out
+This range of the clip will be played back and exported only.
 
 ## Processing
 
+## Details
+
+## Linear Gradient
+
+## LUT
+
+## Filter
+
+## Transformation
 
 
 # Processing pipeline
