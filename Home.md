@@ -4,9 +4,9 @@ Here we will try to write down how we realized the key features of MLV App.
 
 # 1. Definitions
 ## Session
-A session consists of a set of MLV clips. For each clip all settings from edit area are saved.
+A session consists of a set of MLV clips. For each clip one receipt is saved.
 ## Receipt
-A receipt saves all settings from edit area for a clip.
+A receipt contains all settings from edit area for one clip.
 
 # 2. Menu
 ## 2.1 File
