@@ -122,6 +122,7 @@ Analyses and adjusts the highlights using a blurred mask.
 Analyses and adjusts the shadows using a blurred mask.
 ### Highlight Reconstruction
 Remove pink highlights. 
+
 _Note 1: if it does not work, mostly RAW White Level is set wrong._
 _Note 2: for dual iso clips, pink highlights can not always be detected._
 ### Profile
@@ -133,12 +134,14 @@ This enables also Chroma Blur Radius. If disabled, "Sharpen" will sharpen all ch
 ### Sharpen 
 Sharpen the image. _Note: see also Chroma Separation._
 ### Chroma Blur Radius
-Blur the chroma channels using the given pixel radius.
+Blur the chroma channels using the given pixel radius. This is useful to remove color noise, false color artifacts, ...
 ### Denoiser (2D median)
 This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
 
 ## 4.5 Linear Gradient
+This set of parameters offers a kind of gradiation ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
+The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
 
 ## 4.6 LUT
 
