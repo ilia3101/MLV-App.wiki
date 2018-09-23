@@ -59,6 +59,21 @@ There are two different playback modes: non drop frame mode, and drop frame mode
 ### Debayer for Preview
 This changes the demosaicing algorithm used for the viewer. The demosaicing algorithm is one of the most time consuming parts in the processing pipeline, depending on the chosen algorithm. On the other side preview quality also depends the chosen algorithm. The fastest algorithm is "Simple" and the (mostly) best algorithm is "AMaZE". In order to be able to see the clip as fast as possible with best quality, there is the option "AMaZE cached". If this option is chosen, the user has to wait, if status bar lable tells "Caching: active". If status bar lable switches again to "Caching: idle" the clip is loaded to RAM (depending on the length of the clip, the clip may be larger as the reserved memory) and can be watched.
 
+# Demosaicing Algorithms
+![Demosaicing algorithm demonstation](https://pictshare.net/mzpqdk9o9j.gif)
+### None 
+No debayering will run. This just copies monochrome color information from RAW to shown picture. Depending on chosen WhiteBalance, the picture could be colored to one single color.
+### Simple
+This is a very fast but stupid demosaicing algorithm. It interprets a 2x2 pixel array (RGGB) to a color. This looks not very fine, consists of copying actions mostly. No interpolation is done at all.
+### Bilinear
+Is a very fast algorithm, and interpolates colors between the pixels. Looks better than "Simple".
+### LMMSE
+Zhang-Wu LMMSE Image Demosaicking - Color demosaicking via directional linear minimum mean square-error estimation.
+### IGV
+Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Looks best on high ISO clips.
+### AMaZE
+Aliasing Minimization and Zipper Elimination. Looks best mostly.
+
 # Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
 
