@@ -39,6 +39,18 @@ Export the frame shown in the viewer as PNG file.
 Setup the export settings. They consist of the codec, codec option, debayer (demosaic algorithm), resolution (ffmpeg codecs only), framerate override (ffmpeg only & AVFoundation), Smooth aliasing (ffmpeg only), audio, post export script (OSX only).
 Smooth aliasing smooths aliasing artifacts. This works best for clips with a very slight movement.
 
+## Edit
+### Copy Receipt
+First, this opens a dialog where the user is able to select the settings only, which shall be copied to another/other clip(s) from the session. The selected settings from the opened clip will be copied to clipboard.
+### Paste Receipt
+The receipt settings copied to clipboard will be pasted to all selected clips in the session list, or to the opened clip.
+### Export Receipt
+This is the same like Copy Receipt, but the receipt is not copied to clipboard - it is saved to a file on disk.
+### Import Receipt
+This pastes a receipt which was previously saved to disk to the opened clip.
+### Reset Receipt
+This resets all parameters from the receipt (in the edit area) to their default. _Note: a single parameter can be reset by doubleclicking on the slider handle._
+
 # Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
 
