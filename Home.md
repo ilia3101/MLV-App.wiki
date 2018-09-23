@@ -21,7 +21,7 @@ Saves the opened session to disk.
 A MAPP file contains video frame index (absolute offsets to all video frames start in MLV). MAPP also includes audio frame index and all needed block header copies. Hence there is no need to open and scan MLV file second time at all. Audio index simplifies audio data access when this data is to be loaded. WAV file is not saved separately. So when MAPP is active and MLV does not contain audio, the second loading is lightning fast.
 
 ### Import MLV
-This action imports (a) MLV file(s).
+This action imports (a) MLV file(s) to the session.
 
 ### FCPXML Import Assistant
 This opens a dialog, which helps opening all used clips from a FCPXML project file. The assistant trys to find a MLV equivalent to the clips from the FCPXML project.
@@ -30,10 +30,14 @@ This opens a dialog, which helps opening all used clips from a FCPXML project fi
 Open a dialog, which shows the metadata from the MLV file.
 
 ### Export Selected Clips
+This action exports the clips, which are selected in the Session List area, using the selected codec from Export Settings.
 
 ### Export Actual Frame
+Export the frame shown in the viewer as PNG file.
 
 ### Export Settings
+Setup the export settings. They consist of the codec, codec option, debayer (demosaic algorithm), resolution (ffmpeg codecs only), framerate override (ffmpeg only & AVFoundation), Smooth aliasing (ffmpeg only), audio, post export script (OSX only).
+Smooth aliasing smooths aliasing artifacts. This works best for clips with a very slight movement.
 
 # Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
