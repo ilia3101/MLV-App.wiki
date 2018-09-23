@@ -74,6 +74,36 @@ Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Loo
 ### AMaZE
 Aliasing Minimization and Zipper Elimination. Looks best mostly.
 
+# Edit Area
+## RAW Corrections
+### Enable RAW Correction
+Switch the whole RAW Correction block on/off.
+### Darkframe Subtraction
+Use this to remove static noise from the clip.
+### Fix Focus Dots
+Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. These dots can be removed using this option.
+### Fix Bad Pixels
+Use this option to remove dead pixels from clip.
+### Chroma Smooth
+Smoothes chroma on RAW data.
+### Vertical Stripes
+Some cameras record vertical stripes. Use this option to remove them.
+### Dual ISO
+Use this "On" to switch Dual ISO processing on. _Note: the calculation is very time consuming!_ "Preview" mode is by far faster, but only works on 14bit clips.
+### Pattern Noise
+
+### RAW Black Level
+Adjust the RAW Black Level if it was not correct in the metadata (mostly it is). If this parameter is wrong, picture shadows get pink or green.
+
+### RAW White Level
+Adjust the RAW White Level if it was not correct in the metadata. If "Highlight Reconstruction" does not work, mostly RAW White Level is set wrong.
+
+## Cut In & Cut Out
+
+## Processing
+
+
+
 # Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
 
