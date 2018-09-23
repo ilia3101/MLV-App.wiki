@@ -26,6 +26,8 @@ This action imports (a) MLV file(s) to the session.
 ### FCPXML Import Assistant
 This opens a dialog, which helps opening all used clips from a FCPXML project file. The assistant trys to find a MLV equivalent to the clips from the FCPXML project.
 
+![bildschirmfoto 2018-08-11 um 16 05 49](https://user-images.githubusercontent.com/30245296/43992577-b5895d7e-9d80-11e8-9f80-7760144ab20d.png)
+
 ### Clip Information
 Open a dialog, which shows the metadata from the MLV file.
 
