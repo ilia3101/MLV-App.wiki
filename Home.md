@@ -2,6 +2,39 @@ Welcome to the MLV-App wiki!
 
 Here we will try to write down how we realized the key features of MLV App.
 
+# Definitions
+## Session
+A session consists of a set of MLV clips. For each clip all settings from edit area are saved.
+## Receipt
+A receipt saves all settings from edit area for a clip.
+
+# Menu
+## File
+### New Session
+Create a new empty session. If you are in a session, this session will be closed.
+### Open Session
+Opens an existing session from disk.
+### Save Session
+Saves the opened session to disk.
+
+### Create MAPP Files
+A MAPP file contains video frame index (absolute offsets to all video frames start in MLV). MAPP also includes audio frame index and all needed block header copies. Hence there is no need to open and scan MLV file second time at all. Audio index simplifies audio data access when this data is to be loaded. WAV file is not saved separately. So when MAPP is active and MLV does not contain audio, the second loading is lightning fast.
+
+### Import MLV
+This action imports (a) MLV file(s).
+
+### FCPXML Import Assistant
+This opens a dialog, which helps opening all used clips from a FCPXML project file. The assistant trys to find a MLV equivalent to the clips from the FCPXML project.
+
+### Clip Information
+Open a dialog, which shows the metadata from the MLV file.
+
+### Export Selected Clips
+
+### Export Actual Frame
+
+### Export Settings
+
 # Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
 
