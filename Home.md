@@ -124,10 +124,21 @@ Analyses and adjusts the shadows using a blurred mask.
 Remove pink highlights. 
 _Note 1: if it does not work, mostly RAW White Level is set wrong._
 _Note 2: for dual iso clips, pink highlights can not always be detected._
+### Profile
+This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
 ## Details
+### Chroma Separation
+This enables also Chroma Blur Radius. If disabled, "Sharpen" will sharpen all channels. If enabled, "Sharpen" will sharpen luminance channel only.
+### Sharpen 
+Sharpen the image. _Note: see also Chroma Separation._
+### Chroma Blur Radius
+Blur the chroma channels using the given pixel radius.
+### Denoiser (2D median)
+This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
 
 ## Linear Gradient
+
 
 ## LUT
 
