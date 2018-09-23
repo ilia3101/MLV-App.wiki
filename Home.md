@@ -82,14 +82,17 @@ Switch the whole RAW Correction block on/off.
 Use this to remove static noise from the clip.
 ### Fix Focus Dots
 Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. These dots can be removed using this option.
+
 ![bildschirmfoto 2018-09-23 um 13 38 08](https://user-images.githubusercontent.com/30245296/45927633-6e08a680-bf36-11e8-9211-878967e464c0.png)
 ### Fix Bad Pixels
 Use this option to remove dead pixels from clip.
+
 ![bildschirmfoto 2018-09-23 um 13 40 08](https://user-images.githubusercontent.com/30245296/45927655-9ee8db80-bf36-11e8-9773-c64fa75507f5.png)
 ### Chroma Smooth
 Smoothes chroma on RAW data.
 ### Vertical Stripes
 Some cameras record vertical stripes. Use this option to remove them.
+
 ![bildschirmfoto 2018-09-23 um 13 41 59](https://user-images.githubusercontent.com/30245296/45927673-e2dbe080-bf36-11e8-9b40-bd57c8d34394.png)
 ### Dual ISO
 Use this "On" to switch Dual ISO processing on. _Note: the calculation is very time consuming!_ "Preview" mode is by far faster, but only works on 14bit clips.
