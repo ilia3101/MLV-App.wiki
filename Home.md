@@ -99,6 +99,7 @@ Some cameras record vertical stripes. Use this option to remove them.
 ### Dual ISO
 Use this "On" to switch Dual ISO processing on. _Note: the calculation is very time consuming!_ "Preview" mode is by far faster, but only works on 14bit clips.
 ### Pattern Noise
+This is the pattern noise reduction algorithm by a1ex.
 
 ### RAW Black Level
 Adjust the RAW Black Level if it was not correct in the metadata (mostly it is). If this parameter is wrong, picture shadows get pink or green.
