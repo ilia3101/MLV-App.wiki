@@ -2,13 +2,13 @@ Welcome to the MLV-App wiki!
 
 Here we will try to write down how we realized the key features of MLV App.
 
-# Definitions
+# 1. Definitions
 ## Session
 A session consists of a set of MLV clips. For each clip all settings from edit area are saved.
 ## Receipt
 A receipt saves all settings from edit area for a clip.
 
-# Menu
+# 2. Menu
 ## File
 ### New Session
 Create a new empty session. If you are in a session, this session will be closed.
@@ -59,7 +59,7 @@ There are two different playback modes: non drop frame mode, and drop frame mode
 ### Debayer for Preview
 This changes the demosaicing algorithm used for the viewer. The demosaicing algorithm is one of the most time consuming parts in the processing pipeline, depending on the chosen algorithm. On the other side preview quality also depends the chosen algorithm. The fastest algorithm is "Simple" and the (mostly) best algorithm is "AMaZE". In order to be able to see the clip as fast as possible with best quality, there is the option "AMaZE cached". If this option is chosen, the user has to wait, if status bar lable tells "Caching: active". If status bar lable switches again to "Caching: idle" the clip is loaded to RAM (depending on the length of the clip, the clip may be larger as the reserved memory) and can be watched.
 
-# Demosaicing Algorithms
+# 3. Demosaicing Algorithms
 ![Demosaicing algorithm demonstation](https://pictshare.net/mzpqdk9o9j.gif)
 ### None 
 No debayering will run. This just copies monochrome color information from RAW to shown picture. Depending on chosen WhiteBalance, the picture could be colored to one single color.
@@ -74,7 +74,7 @@ Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Loo
 ### AMaZE
 Aliasing Minimization and Zipper Elimination. Looks best mostly.
 
-# Edit Area
+# 4. Edit Area
 ## RAW Corrections
 ### Enable RAW Correction
 Switch the whole RAW Correction block on/off.
@@ -102,6 +102,28 @@ Adjust the RAW White Level if it was not correct in the metadata. If "Highlight 
 This range of the clip will be played back and exported only.
 
 ## Processing
+### Exposure & Contrast
+Correct the exposure in EV and adjust the contrast.
+### White Balance (Temperature and Tint)
+The white balance can be adjusted manually using the two sliders, or using the picker. When using the picker, use the button in the right of the pipette button, to toggle between "grey" and "skin". Picking on grey adjusts the white balance on uncolored areas, picking on skin adjusts white balance on human skin.
+### Clarity
+The Clarity slider is useful, when it comes to give your images extra punch and impact, or to give it a dreamy look.
+### Saturation
+Adjust the saturation intensity of all colors.
+### Vibrance
+Adjust the saturation in dependency, how saturated colors are already.
+### Curve (Dark/Light Strength/Range)
+Adjust "how black black" and "how white white is".
+### Lighten
+Lightens the picture, specially dark parts.
+### Highlights
+Analyses and adjusts the highlights using a blurred mask.
+### Shadows 
+Analyses and adjusts the shadows using a blurred mask.
+### Highlight Reconstruction
+Remove pink highlights. 
+_Note 1: if it does not work, mostly RAW White Level is set wrong._
+_Note 2: for dual iso clips, pink highlights can not always be detected._
 
 ## Details
 
@@ -114,7 +136,7 @@ This range of the clip will be played back and exported only.
 ## Transformation
 
 
-# Processing pipeline
+# 5. Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
 
 This use of 16 bit integers only causes a huge amount of difficulties with not clipping things, and is why developing new features like highlights and shadows got difficult (also why I did it wrong - did not want to clip stuff - more on this later). However all the processing features I created never ever clipped anything [1], so it's the same result as if it was done in floats... just more difficult to program new features.
