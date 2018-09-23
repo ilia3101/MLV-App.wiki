@@ -146,12 +146,24 @@ The position and length of the filter can be drawn on the picture using the pen 
 
 ![bildschirmfoto 2018-08-29 um 12 45 19](https://user-images.githubusercontent.com/30245296/44783071-7fee6800-ab89-11e8-87c9-4cf1654cc1ff.png)
 
+Hide the lines by collapsing the "Linear Gradient" group box.
+
 ## 4.6 LUT
+Enable and select a 1D/3D .cube LookUpTable. 
 
 ## 4.7 Filter
+Enable, select, and adjust Strength of a predefined picture look.
 
 ## 4.8 Transformation
+### Width Stretch
+When using anamorph lenses, the stretch factor can be adjusted here.
 
+### Height Stretch
+Wrong height ratio can be corrected here, when using pixel binning and skipping. 
+_Note: if metadata exists, MLV App adjusts this parameter automatically._
+
+### Upside Down
+This option turns the picture by 180°.
 
 # 5. Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
