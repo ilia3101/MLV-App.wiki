@@ -148,7 +148,7 @@ Blur the chroma channels using the given pixel radius. This is useful to remove 
 This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
 
 ## 4.5 Linear Gradient
-This set of parameters offers a kind of gradiation ND filter. Additionally to exposure, contrast can be adjusted as well. 
+This set of parameters offers a kind of graduated ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
 The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
 
