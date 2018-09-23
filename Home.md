@@ -9,7 +9,7 @@ A session consists of a set of MLV clips. For each clip all settings from edit a
 A receipt saves all settings from edit area for a clip.
 
 # 2. Menu
-## File
+## 2.1 File
 ### New Session
 Create a new empty session. If you are in a session, this session will be closed.
 ### Open Session
@@ -39,7 +39,7 @@ Export the frame shown in the viewer as PNG file.
 Setup the export settings. They consist of the codec, codec option, debayer (demosaic algorithm), resolution (ffmpeg codecs only), framerate override (ffmpeg only & AVFoundation), Smooth aliasing (ffmpeg only), audio, post export script (OSX only).
 Smooth aliasing smooths aliasing artifacts. This works best for clips with a very slight movement.
 
-## Edit
+## 2.2 Edit
 ### Copy Receipt
 First, this opens a dialog where the user is able to select the settings only, which shall be copied to another/other clip(s) from the session. The selected settings from the opened clip will be copied to clipboard.
 ### Paste Receipt
@@ -51,7 +51,7 @@ This pastes a receipt which was previously saved to disk to the opened clip.
 ### Reset Receipt
 This resets all parameters from the receipt (in the edit area) to their default. _Note: a single parameter can be reset by doubleclicking on the slider handle._
 
-## Playback
+## 2.3 Playback
 ### Enable Audio Output
 This enables/disables the audio output on playback.
 ### Drop Frame Mode
@@ -75,7 +75,7 @@ Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Loo
 Aliasing Minimization and Zipper Elimination. Looks best mostly.
 
 # 4. Edit Area
-## RAW Corrections
+## 4.1 RAW Corrections
 ### Enable RAW Correction
 Switch the whole RAW Correction block on/off.
 ### Darkframe Subtraction
@@ -98,10 +98,10 @@ Adjust the RAW Black Level if it was not correct in the metadata (mostly it is).
 ### RAW White Level
 Adjust the RAW White Level if it was not correct in the metadata. If "Highlight Reconstruction" does not work, mostly RAW White Level is set wrong and has to be corrected (lowered).
 
-## Cut In & Cut Out
+## 4.2 Cut In & Cut Out
 This range of the clip will be played back and exported only.
 
-## Processing
+## 4.3 Processing
 ### Exposure & Contrast
 Correct the exposure in EV and adjust the contrast.
 ### White Balance (Temperature and Tint)
@@ -127,7 +127,7 @@ _Note 2: for dual iso clips, pink highlights can not always be detected._
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
-## Details
+## 4.4 Details
 ### Chroma Separation
 This enables also Chroma Blur Radius. If disabled, "Sharpen" will sharpen all channels. If enabled, "Sharpen" will sharpen luminance channel only.
 ### Sharpen 
@@ -137,14 +137,14 @@ Blur the chroma channels using the given pixel radius.
 ### Denoiser (2D median)
 This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
 
-## Linear Gradient
+## 4.5 Linear Gradient
 
 
-## LUT
+## 4.6 LUT
 
-## Filter
+## 4.7 Filter
 
-## Transformation
+## 4.8 Transformation
 
 
 # 5. Processing pipeline
