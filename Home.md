@@ -85,7 +85,7 @@ Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. Thes
 
 ![bildschirmfoto 2018-09-23 um 13 38 08](https://user-images.githubusercontent.com/30245296/45927633-6e08a680-bf36-11e8-9211-878967e464c0.png)
 ### Fix Bad Pixels
-Use this option to remove dead pixels from clip.
+Use this option to remove dead pixels from the clip.
 
 ![bildschirmfoto 2018-09-23 um 13 40 08](https://user-images.githubusercontent.com/30245296/45927655-9ee8db80-bf36-11e8-9773-c64fa75507f5.png)
 ### Chroma Smooth
