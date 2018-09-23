@@ -124,6 +124,7 @@ Analyses and adjusts the shadows using a blurred mask.
 Remove pink highlights. 
 
 _Note 1: if it does not work, mostly RAW White Level is set wrong._
+
 _Note 2: for dual iso clips, pink highlights can not always be detected._
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
@@ -142,6 +143,8 @@ This is a very simple 2D median denoiser. Window size and Strength can be adjust
 This set of parameters offers a kind of gradiation ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
 The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
+
+![bildschirmfoto 2018-08-29 um 12 45 19](https://user-images.githubusercontent.com/30245296/44783071-7fee6800-ab89-11e8-87c9-4cf1654cc1ff.png)
 
 ## 4.6 LUT
 
