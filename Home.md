@@ -27,11 +27,11 @@ This action imports (a) MLV file(s) to the session.
 This opens a dialog, which helps opening all used clips from a FCPXML project file. The assistant trys to find a MLV equivalent to the clips from the FCPXML project.
 _Example: as first step for a project all recorded MLV files were opened and all clips were exported as proxy. As second step, the project was cut in a NLE. As third step, all used clips shall be graded and exported with maximal quality. Here, this assistant helps opening only the used clips to the session._
 
+![bildschirmfoto 2018-08-11 um 16 05 49](https://user-images.githubusercontent.com/30245296/43992577-b5895d7e-9d80-11e8-9f80-7760144ab20d.png)
+
 ### FCPXML Selection Assistant
 This opens a dialog, which helps selecting all used clips from a FCPXML project file. The assistant trys to find the equivalent clips in the session and selects them. The selection can be inverted.
 _Example: as first step for a project all recorded MLV files were opened, some adjustments were made and all clips were exported as proxy. As second step, the project was cut in a NLE. As third step, all used clips shall be graded and exported with maximal quality. Here, this assistant helps removing the unused clips from the session. So the adjustments from step one don't get lost._
-
-![bildschirmfoto 2018-08-11 um 16 05 49](https://user-images.githubusercontent.com/30245296/43992577-b5895d7e-9d80-11e8-9f80-7760144ab20d.png)
 
 ### Clip Information
 Open a dialog, which shows the metadata from the MLV file.
