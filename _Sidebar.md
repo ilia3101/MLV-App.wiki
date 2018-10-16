@@ -8,6 +8,8 @@
 
 - [FCPXML Import Assistant](https://github.com/ilia3101/MLV-App/wiki#fcpxml-import-assistant)
 
+- [FCPXML Selection Assistant](https://github.com/ilia3101/MLV-App/wiki#fcpxml-selection-assistant)
+
 3. [Demosaicing Algorithms](https://github.com/ilia3101/MLV-App/wiki#3-demosaicing-algorithms)
 
 4. [Edit Area](https://github.com/ilia3101/MLV-App/wiki#4-edit-area)
