@@ -70,6 +70,8 @@ This resets all parameters from the receipt (in the edit area) to their default.
 ## 2.3 Playback
 ### Enable Audio Output
 This enables/disables the audio output on playback.
+### Remember Playback Position
+This saves the last playback position for each clip loaded in the session. If a clip in the session is selected again, this last playback position is reloaded.
 ### Drop Frame Mode
 There are two different playback modes: non drop frame mode, and drop frame mode. The first one shows all frames from the clip, when playing the clip. On slower computers this will look like slowmotion. In order to preview the clip in realtime (here: synced to real world time and synced to audio (if availlable)), drop frame mode can be used (all frames which can't be rendered and shown in time will be ignored).
 ### Debayer for Preview
