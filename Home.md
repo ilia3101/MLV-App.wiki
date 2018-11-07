@@ -151,6 +151,8 @@ Remove pink highlights.
 _Note 1: if it does not work, mostly RAW White Level is set wrong._
 
 _Note 2: for dual iso clips, pink highlights can not always be detected._
+### Use Camera Matrix
+If enabled, scientific whitebalance calculation is applied.
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
