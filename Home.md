@@ -145,6 +145,8 @@ Lightens the picture, specially dark parts.
 Analyses and adjusts the highlights using a blurred mask.
 ### Shadows 
 Analyses and adjusts the shadows using a blurred mask.
+### Gradation Curves
+Adjust gradation curves independently for Y, R, G, B.
 ### Highlight Reconstruction
 Remove pink highlights. 
 
@@ -166,7 +168,15 @@ Blur the chroma channels using the given pixel radius. This is useful to remove 
 ### Denoiser (2D median)
 This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
 
-## 4.5 Linear Gradient
+## 4.5 HSL (Hue Saturation Luminance)
+### Hue vs. Hue
+Adjust the color in relation to color. For example: make yellow more green (+) or red (-).
+### Hue vs. Saturation
+Adjust saturation in relation to color. For example: make blue -> grey (-), but red -> red (+).
+### Hue vs. Luminance
+Adjust luminance in relation to color. For example: make blue darker (-), but red brighter (+).
+
+## 4.6 Linear Gradient
 This set of parameters offers a kind of graduated ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
 The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
@@ -175,13 +185,13 @@ The position and length of the filter can be drawn on the picture using the pen 
 
 Hide the lines by collapsing the "Linear Gradient" group box.
 
-## 4.6 LUT
+## 4.7 LUT
 Enable and select a 1D/3D .cube LookUpTable. 
 
-## 4.7 Filter
+## 4.8 Filter
 Enable, select, and adjust Strength of a predefined picture look.
 
-## 4.8 Transformation
+## 4.9 Transformation
 ### Width Stretch
 When using anamorph lenses, the stretch factor can be adjusted here.
 
