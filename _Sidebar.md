@@ -22,12 +22,14 @@
 
 4.4 [Details](https://github.com/ilia3101/MLV-App/wiki#44-details)
 
-4.5 [Linear Gradient](https://github.com/ilia3101/MLV-App/wiki#45-linear-gradient)
+4.5 [HSL](https://github.com/ilia3101/MLV-App/wiki#45-hsl-hue-saturation-luminance)
 
-4.6 [LUT](https://github.com/ilia3101/MLV-App/wiki#46-lut)
+4.6 [Linear Gradient](https://github.com/ilia3101/MLV-App/wiki#46-linear-gradient)
 
-4.7 [Filter](https://github.com/ilia3101/MLV-App/wiki#47-filter)
+4.7 [LUT](https://github.com/ilia3101/MLV-App/wiki#47-lut)
 
-4.8 [Transformation](https://github.com/ilia3101/MLV-App/wiki#48-transformation)
+4.8 [Filter](https://github.com/ilia3101/MLV-App/wiki#48-filter)
+
+4.9 [Transformation](https://github.com/ilia3101/MLV-App/wiki#49-transformation)
 
 5. [Processing Pipeline](https://github.com/ilia3101/MLV-App/wiki#5-processing-pipeline)
