@@ -98,6 +98,11 @@ Aliasing Minimization and Zipper Elimination. Looks best mostly.
 Switch the whole RAW Correction block on/off.
 ### Darkframe Subtraction
 Use this to remove static noise from the clip.
+- Record with identical settings and identical equipment a clip with lens cap mounted. Some seconds are enough.
+- Import MLV into MLVApp.
+- Export this file as MLV, Averaged Frame. Now you have your darkframe.
+- Import your clip.
+- Go to RAW Corrections, press darkframe folder icon and select your darkframe. Static noise will be removed now.
 ### Fix Focus Dots
 Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. These dots can be removed using this option.
 
