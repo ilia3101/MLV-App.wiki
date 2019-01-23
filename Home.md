@@ -91,6 +91,8 @@ Zhang-Wu LMMSE Image Demosaicking - Color demosaicking via directional linear mi
 Bayer CFA Demosaicing using Integrated Gaussian Vector on Color Differences. Looks best on high ISO clips.
 ### AMaZE
 Aliasing Minimization and Zipper Elimination. Looks best mostly.
+### AHD
+Adaptive Homogeneity-Directed interpolation is based on the work of Keigo Hirakawa, Thomas Parks, and Paul Lee.
 
 # 4. Edit Area
 ## 4.1 RAW Correction
