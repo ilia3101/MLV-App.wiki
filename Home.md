@@ -163,7 +163,7 @@ _Note 2: for dual iso clips, pink highlights can not always be detected._
 ### Camera Matrix
 - Don't Use Camera Matrix: no scientific whitebalance calculation is applied
 - Use Camera Matrix: scientific whitebalance calculation is applied
-- Uncolorscience Fix: a tweaked whitebalance calculation which may look better than "Use Camera Matrix" option for temperatures below 4000K 
+- Uncolorscience Fix: a tweaked whitebalance calculation which may look better than "Use Camera Matrix" option for temperatures below 4000K, on the cost of blue / green channel quality 
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
