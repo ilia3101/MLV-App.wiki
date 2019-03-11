@@ -185,7 +185,10 @@ Adjust saturation in relation to color. For example: make blue -> grey (-), but 
 ### Hue vs. Luminance
 Adjust luminance in relation to color. For example: make blue darker (-), but red brighter (+).
 
-## 4.6 Linear Gradient
+## 4.6 Toning
+Select a hue and a strength. This simulates a hardware color filter.
+
+## 4.7 Linear Gradient
 This set of parameters offers a kind of graduated ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
 The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
@@ -194,19 +197,25 @@ The position and length of the filter can be drawn on the picture using the pen 
 
 Hide the lines by collapsing the "Linear Gradient" group box.
 
-## 4.7 LUT
+## 4.8 LUT
 Enable and select a 1D/3D .cube LookUpTable. 
 
-## 4.8 Filter
+## 4.9 Filter
 Enable, select, and adjust Strength of a predefined picture look.
 
-## 4.9 Transformation
+## 4.10 Vignette
+Use strength slider to correct existing vignettes in your footage (-> positive strength) or as vignette effect (->negative strength). The radius slider defines the area starting from the middle, which rests untouched.
+
+## 4.11 Transformation
 ### Width Stretch
 When using anamorph lenses, the stretch factor can be adjusted here.
 
 ### Height Stretch
 Wrong height ratio can be corrected here, when using pixel binning and skipping. 
 _Note: if metadata exists, MLV App adjusts this parameter automatically._
+
+### Final resolution
+A grey label shows the resulting final resolution of your clip.
 
 ### Upside Down
 This option turns the picture by 180°.
