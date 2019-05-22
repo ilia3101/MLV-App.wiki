@@ -176,6 +176,10 @@ Sharpen the image. _Note: see also Chroma Separation._
 Blur the chroma channels using the given pixel radius. This is useful to remove color noise, false color artifacts, ...
 ### Denoiser (2D median)
 This is a very simple 2D median denoiser. Window size and Strength can be adjusted.
+### Denoiser RBF
+This is a denoiser which works via recursive bilateral filtering. MLVApp separates the filter to luma and chroma. The filter radius can be defined.
+### Grain
+Use the grain slider to add some very simple generated film grain.
 
 ## 4.5 HSL (Hue Saturation Luminance)
 ### Hue vs. Hue
@@ -204,7 +208,7 @@ Enable and select a 1D/3D .cube LookUpTable.
 Enable, select, and adjust Strength of a predefined picture look.
 
 ## 4.10 Vignette
-Use strength slider to correct existing vignettes in your footage (-> positive strength) or as vignette effect (->negative strength). The radius slider defines the area starting from the middle, which rests untouched.
+Use strength slider to correct existing vignettes in your footage (-> positive strength) or as vignette effect (->negative strength). The radius slider defines the area starting from the middle, which rests untouched. The shape slider can be used to change the shape of the vignette between circle and oval.
 
 ## 4.11 Transformation
 ### Width Stretch
@@ -219,6 +223,9 @@ A grey label shows the resulting final resolution of your clip.
 
 ### Upside Down
 This option turns the picture by 180°.
+
+### ffmpeg vid.stab
+Vid.stab can be used to stabilize shaky footage. Therefor the export codec must be H.264! The function of the parameters is described on ffmpeg and vid.stab pages.
 
 # 5. Processing pipeline
 Almost everything in processing is done through 65535-long lookup tables for more speed than using actual calculations (and quite badly organized in my opinion, all the arrays[65536] in the processing object are look up tables.
