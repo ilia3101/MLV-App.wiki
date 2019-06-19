@@ -106,9 +106,17 @@ Use this to remove static noise from the clip.
 - Import your clip.
 - Go to RAW Corrections, press darkframe folder icon and select your darkframe. Static noise will be removed now.
 ### Fix Focus Dots
-Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. These dots can be removed using this option. Via drap and drop to the MLVApp window, new focus pixel maps can be installed. Additionally installed focus pixel maps are located next to the MLVApp executable.
+Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. These dots can be removed using this option. 
 
 ![bildschirmfoto 2018-09-23 um 13 38 08](https://user-images.githubusercontent.com/30245296/45927633-6e08a680-bf36-11e8-9211-878967e464c0.png)
+
+Via drap and drop to the MLVApp window, new focus pixel maps can be installed. Additionally installed focus pixel maps are located next to the MLVApp executable. Get current focus pixel maps for your camera e.g. [from dfort](https://bitbucket.org/daniel_fort/ml-focus-pixels/downloads/). The first number of focus pixel maps is the camera id:
+* Canon EOS 650D, Canon EOS Rebel T4i, Canon EOS Kiss X6i: _80000301_
+* Canon EOS 700D, Canon EOS Rebel T5i, Canon EOS Kiss X7i: _80000326_
+* Canon EOS M: _80000331_
+* Canon EOS 100D, Canon EOS Rebel SL1, Canon EOS Kiss X7: _80000346_
+* Canon EOS M2: _80000355_
+
 ### Fix Bad Pixels
 Use this option to remove dead pixels from the clip.
 
