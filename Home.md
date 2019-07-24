@@ -169,9 +169,9 @@ _Note 1: if it does not work, mostly RAW White Level is set wrong._
 
 _Note 2: for dual iso clips, pink highlights can not always be detected._
 ### Camera Matrix
-- Don't Use Camera Matrix: no scientific whitebalance calculation is applied
-- Use Camera Matrix: scientific whitebalance calculation is applied
-- Uncolorscience Fix: a tweaked whitebalance calculation which may look better than "Use Camera Matrix" option for temperatures below 4000K, on the cost of blue / green channel quality 
+- Don't Use Camera Matrix: camera's native RGB channels are interpreted as rec709 primaries, and white balance is done in those colour channels - I do not recommend this mode for accuracy, also different cameras will not match.
+- Use Camera Matrix: camera colours are converted to MLV App's processing gamut accurately using camera specific matrix, and white balance is done in LMS colour space (where the R, G and B channels imitate eye colour cells), which should preserve colour constancy better.
+- Uncolorscience Fix: Same as use camera matrix, except the white balance is not done in LMS gamut, instead it is one that @Danne came up with by tweaking matrix values, it helps reduce blue clipping at lower colour temperatures (2000-3000K), but should not be used if there aren't any clipping problems, as it can and will affect colour quality or accuracy. This mode will be removed when BetterProcessing branch is complete (it should fix the clipping issues). 
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
