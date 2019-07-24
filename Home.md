@@ -172,6 +172,8 @@ _Note 2: for dual iso clips, pink highlights can not always be detected._
 - Don't Use Camera Matrix: camera's native RGB channels are interpreted as rec709 primaries, and white balance is done in those colour channels - I do not recommend this mode for accuracy, also different cameras will not match.
 - Use Camera Matrix: camera colours are converted to MLV App's processing gamut accurately using camera specific matrix, and white balance is done in LMS colour space (where the R, G and B channels imitate eye colour cells), which should preserve colour constancy better.
 - Uncolorscience Fix: Same as use camera matrix, except the white balance is not done in LMS gamut, instead it is one that @Danne came up with by tweaking matrix values, it helps reduce blue clipping at lower colour temperatures (2000-3000K), but should not be used if there aren't any clipping problems, as it can and will affect colour quality or accuracy. This mode will be removed when BetterProcessing branch is complete (it should fix the clipping issues). 
+
+Using "Don't Use Camera Matrix" now may be a decent combination with one of the log curves, as it will preserve the camera's whole gamut and that is good for LOG grading. Arri Alexa Log-C colour space also uses the Alexa sensor's native gamut, so it is a similar idea, same with BMDFilm from Blackmagic. But if you want to grade in MLV App and export a final result, then better to have camera matrix on, that way you get a similar colour experience to a photography raw converter.
 ### Profile
 This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
 
