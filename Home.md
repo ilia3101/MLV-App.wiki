@@ -42,7 +42,7 @@ Open a dialog, which shows the metadata from the MLV file.
 This action exports the clips, which are selected in the Session List area, using the selected codec from Export Settings.
 
 ### Export Actual Frame
-Export the frame shown in the viewer as PNG file.
+Export the frame shown in the viewer as PNG, uncompressed or lossless DNG file.
 
 ### Export Settings
 Setup the export settings. They consist of the codec, codec option, debayer (demosaic algorithm), resolution (ffmpeg codecs only), framerate override (ffmpeg only & AVFoundation), Smooth aliasing (ffmpeg only), HDR blending (ffmpeg only), audio, post export script (OSX only).
