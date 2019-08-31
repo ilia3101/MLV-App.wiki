@@ -10,6 +10,8 @@
 
 - [FCPXML Selection Assistant](https://github.com/ilia3101/MLV-App/wiki#fcpxml-selection-assistant)
 
+- [Export Settings](https://github.com/ilia3101/MLV-App/wiki#export-settings)
+
 3. [Demosaicing Algorithms](https://github.com/ilia3101/MLV-App/wiki#3-demosaicing-algorithms)
 
 4. [Edit Area](https://github.com/ilia3101/MLV-App/wiki#4-edit-area)
