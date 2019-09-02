@@ -121,6 +121,12 @@ Via drap and drop to the MLVApp window, new focus pixel maps can be installed. A
 * Canon EOS 100D, Canon EOS Rebel SL1, Canon EOS Kiss X7: _80000346_
 * Canon EOS M2: _80000355_
 
+Using a Linux AppImage (read only archive) do the following to be able to install focus pixel maps:
+- extract with --appimage-extract option (it creates a directory called: "squashfs-root")
+- copy "ffmpeg" executable in this newly crated directory
+- use ./mlvapp to run application from same directory
+- now use drag and drop feature to load latest focus pixel maps
+
 ### Fix Bad Pixels
 Use this option to remove dead pixels from the clip.
 
