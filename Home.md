@@ -54,8 +54,9 @@ CinemaDNG export only contains RAW Correction parameters and CutIn&CutOut applie
 MLV export only contains CutIn&CutOut applied. All other parameters from edit area don't affect the exported file.
 
 Smooth aliasing smooths aliasing artifacts. This works best for clips with a very slight movement. 
-
 _Note: Smooth aliasing runs when progressbar is at 100% and needs a long time to render._
+
+Export setting presets can be saved and loaded. First setup a setting, then click "+" button. Rename a listed preset by doubleclicking. Load a preset by a single click. Delete a selected preset by clicking "-" button.
 
 ## 2.2 Edit
 ### Copy Receipt
