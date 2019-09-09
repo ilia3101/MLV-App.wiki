@@ -167,28 +167,42 @@ Adjust the saturation in dependency, how saturated colors are already.
 Adjust "how black black" and "how white white is".
 ### Lighten
 Lightens the picture, specially dark parts.
-### Highlights
-Analyses and adjusts the highlights using a blurred mask.
-### Shadows 
-Analyses and adjusts the shadows using a blurred mask.
-### Gradation Curves
-Adjust gradation curves independently for Y, R, G, B.
 ### Highlight Reconstruction
 Remove pink highlights. 
 
 _Note 1: if it does not work, mostly RAW White Level is set wrong._
 
 _Note 2: for dual iso clips, pink highlights can not always be detected._
+
+### Highlights
+Analyses and adjusts the highlights using a blurred mask.
+### Shadows 
+Analyses and adjusts the shadows using a blurred mask.
+### Gradation Curves
+Adjust gradation curves independently for Y, R, G, B.
+
+## 4.4 Profile
+### Profile Preset
+Quick setup for the following parameters.
+
+### Tonemap Function
+After the initial three stages of processing: white balance, gamut conversion and exposure, the data is still linear and unclipped, at this point MLV App applies the selected "tonemapping function". This could be any function you want, it could be an actual tonemapping function like Reinhard, which rolls off the highlights smoothly but still keeps a "linear" intention, it could be a transfer/gamma function such as those defined by Rec709 or sRGB, or it could even be a LOG transfer function. The tonemapping functions are offered as presets, but you could add anything you want in the source code of MLV App.
+
+### Processing Gamut
+Defines, which colour gamut MLV App will convert camera data to. It is simply choosing an RGB colour space except without a transfer function (sometimes called gamma). Only the primaries. This parameter is disabled, if camera matrix is set to "Don't Use Camera Matrix".
+
+### Gamma
+A numerical value defining gamma as a power. Applied to the image after the tonemapping function. If the tonemapping function already did "gamma", for example the rec709 function, gamma should be 1.0 if you want to stick to rec709 standard strictly. However I would not recommend anyone tries to follow the rec709 standard exactly, it clips really ugly. Much better to select Reinhard as tonemapping function, for smooth highlight rolloff, then approximate the rec709 transfer function on top of that, with a gamma value of 2.0.
+
+### Allow Creative Adjustment
+Disable this checkbox, to get a correct transformation. Enable this checkbox, to change the look of the footage with curve tools and other parameters.
+
 ### Camera Matrix
 - Don't Use Camera Matrix: camera's native RGB channels are interpreted as rec709 primaries, and white balance is done in those colour channels - I do not recommend this mode for accuracy, also different cameras will not match.
 - Use Camera Matrix: camera colours are converted to MLV App's processing gamut accurately using camera specific matrix, and white balance is done in LMS colour space (where the R, G and B channels imitate eye colour cells), which should preserve colour constancy better.
 - Uncolorscience Fix: Same as use camera matrix, except the white balance is not done in LMS gamut, instead it is one that @Danne came up with by tweaking matrix values, it helps reduce blue clipping at lower colour temperatures (2000-3000K), but should not be used if there aren't any clipping problems, as it can and will affect colour quality or accuracy. This mode will be removed when BetterProcessing branch is complete (it should fix the clipping issues). 
 
-Using "Don't Use Camera Matrix" now may be a decent combination with one of the log curves, as it will preserve the camera's whole gamut and that is good for LOG grading. Arri Alexa Log-C colour space also uses the Alexa sensor's native gamut, so it is a similar idea, same with BMDFilm from Blackmagic. But if you want to grade in MLV App and export a final result, then better to have camera matrix on, that way you get a similar colour experience to a photography raw converter.
-### Profile
-This adjusts the gamma to a defined profile. For some profiles some parameters are disabled, to be able to export correctly.
-
-## 4.4 Details
+## 4.5 Details
 ### Chroma Separation
 This enables also Chroma Blur Radius. If disabled, "Sharpen" will sharpen all channels. If enabled, "Sharpen" will sharpen luminance channel only.
 ### Sharpen 
@@ -202,7 +216,7 @@ This is a denoiser which works via recursive bilateral filtering. MLVApp separat
 ### Grain
 Use the grain slider to add some very simple generated film grain.
 
-## 4.5 HSL (Hue Saturation Luminance)
+## 4.6 HSL (Hue Saturation Luminance)
 ### Hue vs. Hue
 Adjust the color in relation to color. For example: make yellow more green (+) or red (-).
 ### Hue vs. Saturation
@@ -210,10 +224,10 @@ Adjust saturation in relation to color. For example: make blue -> grey (-), but 
 ### Hue vs. Luminance
 Adjust luminance in relation to color. For example: make blue darker (-), but red brighter (+).
 
-## 4.6 Toning
+## 4.7 Toning
 Select a hue and a strength. This simulates a hardware color filter.
 
-## 4.7 Linear Gradient
+## 4.8 Linear Gradient
 This set of parameters offers a kind of graduated ND filter. Additionally to exposure, contrast can be adjusted as well. 
 
 The position and length of the filter can be drawn on the picture using the pen button. Hovering on the lines on the picture, marks the lines yellow. Clicking an the marked lines makes it possible to adjust the position of the filter.
@@ -222,16 +236,16 @@ The position and length of the filter can be drawn on the picture using the pen 
 
 Hide the lines by collapsing the "Linear Gradient" group box.
 
-## 4.8 LUT
+## 4.9 LUT
 Enable and select a 1D/3D .cube LookUpTable. 
 
-## 4.9 Filter
+## 4.10 Filter
 Enable, select, and adjust Strength of a predefined picture look.
 
-## 4.10 Vignette
+## 4.11 Vignette
 Use strength slider to correct existing vignettes in your footage (-> positive strength) or as vignette effect (->negative strength). The radius slider defines the area starting from the middle, which rests untouched. The shape slider can be used to change the shape of the vignette between circle and oval.
 
-## 4.11 Transformation
+## 4.12 Transformation
 ### Width Stretch
 When using anamorph lenses, the stretch factor can be adjusted here.
 
