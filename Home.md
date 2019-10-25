@@ -223,6 +223,8 @@ Adjust the color in relation to color. For example: make yellow more green (+) o
 Adjust saturation in relation to color. For example: make blue -> grey (-), but red -> red (+).
 ### Hue vs. Luminance
 Adjust luminance in relation to color. For example: make blue darker (-), but red brighter (+).
+### Luminance vs. Saturation
+Adjust saturation in relation to luminance. For example: desaturate shadows (- on the left).
 
 ## 4.7 Toning
 Select a hue and a strength. This simulates a hardware color filter.
