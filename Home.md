@@ -244,8 +244,15 @@ Enable and select a 1D/3D .cube LookUpTable.
 ## 4.10 Filter
 Enable, select, and adjust Strength of a predefined picture look.
 
-## 4.11 Vignette
+## 4.11 Lens Correction
+### Vignette
 Use strength slider to correct existing vignettes in your footage (-> positive strength) or as vignette effect (->negative strength). The radius slider defines the area starting from the middle, which rests untouched. The shape slider can be used to change the shape of the vignette between circle and oval.
+
+### CA Correction Red / Blue
+These two sliders shift the RAW channels with the goal to correct CAs. 
+
+### CA Desaturate / Radius
+The CA threshold slider should be setup to the most possible left value where CAs disappear. This should happen mostly between 85..95, but might be different from clip to clip. Radius slider can be used for large CAs. Here values between 1..5 are mostly best. This feature works on debayered RGB data.
 
 ## 4.12 Transformation
 ### Width Stretch
