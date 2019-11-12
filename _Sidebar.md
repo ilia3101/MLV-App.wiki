@@ -36,7 +36,7 @@
 
 4.10 [Filter](https://github.com/ilia3101/MLV-App/wiki#410-filter)
 
-4.11 [Vignette](https://github.com/ilia3101/MLV-App/wiki#411-vignette)
+4.11 [Lens Correction](https://github.com/ilia3101/MLV-App/wiki#411-lens-correction)
 
 4.12 [Transformation](https://github.com/ilia3101/MLV-App/wiki#412-transformation)
 
