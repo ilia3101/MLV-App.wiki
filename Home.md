@@ -69,6 +69,8 @@ This is the same like Copy Receipt, but the receipt is not copied to clipboard -
 This pastes a receipt which was previously saved to disk to the opened clip.
 ### Reset Receipt
 This resets all parameters from the receipt (in the edit area) to their default. _Note: a single parameter can be reset by doubleclicking on the slider handle._
+### Use Default Receipt
+Select a receipt and use it for all imported clips.
 
 ## 2.3 Playback
 ### Enable Audio Output
@@ -201,6 +203,9 @@ Disable this checkbox, to get a correct transformation. Enable this checkbox, to
 - Don't Use Camera Matrix: camera's native RGB channels are interpreted as rec709 primaries, and white balance is done in those colour channels - it is not recommended for accuracy, also different cameras will not match.
 - Use Camera Matrix: camera colours are converted to MLV App's processing gamut accurately using camera specific matrix, and white balance is done in LMS colour space (where the R, G and B channels imitate eye colour cells), which should preserve colour constancy better.
 - Uncolorscience Fix: Same as use camera matrix, except the white balance is not done in LMS gamut, instead it is one that @Danne came up with by tweaking matrix values, it helps reduce blue clipping at lower colour temperatures (2000-3000K), but should not be used if there aren't any clipping problems, as it can and will affect colour quality or accuracy. This mode will be removed when BetterProcessing branch is complete (it should fix the clipping issues). 
+
+### Cyan Highlight Fix
+Use this, if the highlights are clipped and got cyan.
 
 ## 4.5 Details
 ### Chroma Separation
