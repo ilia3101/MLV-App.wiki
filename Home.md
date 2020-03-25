@@ -60,13 +60,13 @@ Export setting presets can be saved and loaded. First setup a setting, then clic
 
 ## 2.2 Edit
 ### Copy Receipt
-First, this opens a dialog where the user is able to select the settings only, which shall be copied to another/other clip(s) from the session. The selected settings from the opened clip will be copied to clipboard.
+First, this opens a dialog where the user is able to select the settings only, which shall be copied to another/other clip(s) from the session. The selected settings from the selected clip will be copied to clipboard.
 ### Paste Receipt
-The receipt settings copied to clipboard will be pasted to all selected clips in the session list, or to the opened clip.
+The receipt settings copied to clipboard will be pasted to all selected clips in the session list, or to the opened clip in the case of no selection.
 ### Export Receipt
 This is the same like Copy Receipt, but the receipt is not copied to clipboard - it is saved to a file on disk.
 ### Import Receipt
-This pastes a receipt which was previously saved to disk to the opened clip.
+This pastes a receipt which was previously saved to disk to all selected clip.
 ### Reset Receipt
 This resets all parameters from the receipt (in the edit area) to their default. _Note: a single parameter can be reset by doubleclicking on the slider handle._
 ### Use Default Receipt
