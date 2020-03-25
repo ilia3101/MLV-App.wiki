@@ -66,7 +66,7 @@ The receipt settings copied to clipboard will be pasted to all selected clips in
 ### Export Receipt
 This is the same like Copy Receipt, but the receipt is not copied to clipboard - it is saved to a file on disk.
 ### Import Receipt
-This pastes a receipt which was previously saved to disk to all selected clip.
+This pastes a receipt which was previously saved to disk to all selected clips, or to the opened clip in the case of no selection.
 ### Reset Receipt
 This resets all parameters from the receipt (in the edit area) to their default. _Note: a single parameter can be reset by doubleclicking on the slider handle._
 ### Use Default Receipt
