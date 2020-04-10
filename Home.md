@@ -126,7 +126,7 @@ Via drap and drop to the MLVApp window, new focus pixel maps can be installed. A
 
 Using a Linux AppImage (read only archive) do the following to be able to install focus pixel maps:
 - extract with --appimage-extract option (it creates a directory called: "squashfs-root")
-- copy "ffmpeg" executable in this newly crated directory
+- copy "ffmpeg" and "raw2mlv" executable in this newly created directory
 - use ./mlvapp to run application from same directory
 - now use drag and drop feature to load latest focus pixel maps
 
