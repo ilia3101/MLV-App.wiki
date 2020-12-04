@@ -219,7 +219,7 @@ This is a very simple 2D median denoiser. Window size and Strength can be adjust
 ### Denoiser RBF
 This is a denoiser which works via recursive bilateral filtering. MLVApp separates the filter to luma and chroma. The filter radius can be defined.
 ### Grain
-Use the grain slider to add some very simple generated film grain.
+Use the grain strength slider to add some very simple generated film grain. Use the grain luma weight slider to apply more grain to highlights and less grain to shadows.
 
 ## 4.6 HSL (Hue Saturation Luminance)
 ### Hue vs. Hue
