@@ -117,7 +117,7 @@ Cameras like EOS 100D, 700D,... have wrong colored focus dots in the image. Thes
 
 ![bildschirmfoto 2018-09-23 um 13 38 08](https://user-images.githubusercontent.com/30245296/45927633-6e08a680-bf36-11e8-9211-878967e464c0.png)
 
-Via drap and drop to the MLVApp window, new focus pixel maps can be installed. Additionally installed focus pixel maps are located next to the MLVApp executable. Get current focus pixel maps for your camera e.g. [from dfort](https://bitbucket.org/daniel_fort/ml-focus-pixels/downloads/). The first number of focus pixel maps is the camera id:
+Via drap and drop to the MLVApp window, new focus pixel maps can be installed. Additionally installed focus pixel maps are located next to the MLVApp executable. Get current focus pixel maps for your camera e.g. [from here](https://github.com/ilia3101/MLV-App/tree/master/pixel_maps/). The first number of focus pixel maps is the camera id:
 * Canon EOS 650D, Canon EOS Rebel T4i, Canon EOS Kiss X6i: _80000301_
 * Canon EOS 700D, Canon EOS Rebel T5i, Canon EOS Kiss X7i: _80000326_
 * Canon EOS M: _80000331_
