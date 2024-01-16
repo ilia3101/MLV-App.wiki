@@ -211,7 +211,7 @@ Use this, if the highlights are clipped and got cyan.
 ### Chroma Separation
 This enables also Chroma Blur Radius. If disabled, "Sharpen" will sharpen all channels. If enabled, "Sharpen" will sharpen luminance channel only.
 ### Sharpen 
-Sharpen the image. _Note: see also Chroma Separation._
+Sharpen the image. _Note: see also Chroma Separation._ Use the Masking slider, to apply sharpen on edges only (slider full right).
 ### Chroma Blur Radius
 Blur the chroma channels using the given pixel radius. This is useful to remove color noise, false color artifacts, ...
 ### Denoiser (2D median)
@@ -308,10 +308,13 @@ For dual iso clips, the information of highest_green (input for reconstruction) 
 Starting from full 16bit (65535) and searching all local maxima, a maxima which is bigger than a limit is searched. If the maxima become bigger than a smaller limit, green signal was found (no peak found -> no clipped green). This algorithm has to run for each frame...
 6. For the linear gradient a second layer is calculated, using a modified copy of the matrices. Only the visible part is calculated, for speed reasons. Using a mask the gradient layer is applied on the main picture.
 7. Saturation using some weird algorithm Ilia came up with that seemed quick, also using strange lookup tables. Vibrance works exactly like saturation, but calculates RGB to (H)S(V) (S channel only) to be able to set saturation in dependency to saturation already being there. The less saturation there was before, the more saturation will be after applying vibrance.
-8. Contrast look up table
-9. if enabled, conversion to ycbcr through some lookup tables
-10. Sharpening, on all channels if rgb, or on just Y channel if ycbcr
-11. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
-12. convert back to rgb from ycbcr
-13. LUT applied
-14. neural network filter applied
+8. Toning
+9. Contrast look up table
+10. LUT applied
+11. neural network filter applied
+12. Denoise
+13. if enabled, conversion to ycbcr through some lookup tables
+14. Sharpening, on all channels if rgb, or on just Y channel if ycbcr
+15. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
+16. convert back to rgb from ycbcr
+17. Grain
