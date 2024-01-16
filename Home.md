@@ -312,9 +312,12 @@ Starting from full 16bit (65535) and searching all local maxima, a maxima which 
 9. Contrast look up table
 10. LUT applied
 11. neural network filter applied
-12. Denoise
-13. if enabled, conversion to ycbcr through some lookup tables
-14. Sharpening, on all channels if rgb, or on just Y channel if ycbcr
-15. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
-16. convert back to rgb from ycbcr
-17. Grain
+
+`apply_processing_object()` returns to `applyProcessingObject()`. Following tasks done with openMP
+
+2. Denoise
+3. if enabled, conversion to ycbcr through some lookup tables
+4. Sharpening, on all channels if rgb, or on just Y channel if ycbcr
+5. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
+6. convert back to rgb from ycbcr
+7. Grain
