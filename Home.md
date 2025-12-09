@@ -321,3 +321,11 @@ Starting from full 16bit (65535) and searching all local maxima, a maxima which 
 5. if chroma blur enabled and in ycbcr, cb and cr channels are blurred
 6. convert back to rgb from ycbcr
 7. Grain
+
+# 6. Errors and Fixes
+
+## blockSize '0' file corrupted
+
+A MLV file consists of blocks. Each block has a header information, containing the size of the block. If the camera remains out of memory while recording, it might fill the MLV file with many "00" bytes. The file is not readable starting from this point. However the data recorded before this point can be rescued. Thanks to @GhervasaCristian for creating a fix script and cmd app:
+
+https://github.com/GhervasaCristian/MLV_Fixes
