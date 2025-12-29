@@ -141,7 +141,10 @@ Some cameras record vertical stripes. Use this option to remove them.
 
 ![bildschirmfoto 2018-09-23 um 13 41 59](https://user-images.githubusercontent.com/30245296/45927673-e2dbe080-bf36-11e8-9b40-bd57c8d34394.png)
 ### Dual ISO
-Use this "On" to switch Dual ISO processing on. _Note: the calculation is very time consuming!_ "Preview" mode is by far faster, but only works on 14bit clips.
+Use this "On / Force" to switch Dual ISO processing on. Matching exposures by histogram requires you to select a scene/frame with a wide (ideally full) dynamic range for accurate results.
+For best results, try using dark-frame subtraction with the same dual ISO and bit depth settings.
+For faster preview and processing use mean, for better quality use AMaZE interpolation.
+
 ### Pattern Noise
 This is the pattern noise reduction algorithm by a1ex.
 
