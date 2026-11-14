@@ -141,9 +141,21 @@ Some cameras record vertical stripes. Use this option to remove them.
 
 ![bildschirmfoto 2018-09-23 um 13 41 59](https://user-images.githubusercontent.com/30245296/45927673-e2dbe080-bf36-11e8-9b40-bd57c8d34394.png)
 ### Dual ISO
-Use this "On / Force" to switch Dual ISO processing on. Matching exposures by histogram requires you to select a scene/frame with a wide (ideally full) dynamic range for accurate results.
-For best results, try using dark-frame subtraction with the same dual ISO and bit depth settings.
-For faster preview and processing use mean, for better quality use AMaZE interpolation.
+Make sure the correct "Horizontal Pattern" is detected, or Dual ISO processing will fail.
+
+If you see incorrect frames appearing randomly, try selecting "Frame-by-Frame Detection".
+
+The ISO-based correction method provides a good starting point during the initial file load if Dual ISO metadata are present and the clip contains either a dark scene with no highlights or a bright scene with no shadows. In such cases, the histogram-based method may fail or produce an incorrect calculation because there are no complete histograms to match properly.
+
+The histogram-based correction method requires you to select an appropriate frame with a wide (ideally full) dynamic range to achieve accurate results.
+
+These two methods are used only to calculate the "Exposure Correction" and "Black Delta" values. Once calculated during the initial file load, these values are saved and remain unchanged. You can reset and recalculate them at any time by clicking "ISO" or "Histogram".
+
+For best results, try using dark-frame subtraction with the same Dual ISO and bit depth settings, as this eliminates the need for "Black Delta" correction. With a properly matched dark frame, "Black Delta" should always be 0.
+
+You can also try manually adjusting "Exposure Correction" by 0.05 (up or down) until the horizontal lines disappear. If that doesn't help, try adjusting "Black Delta".
+
+For the best quality, use "AMaZE" or "RCD" interpolation. For faster previews and playback, use "Mean" interpolation.
 
 ### Pattern Noise
 This is the pattern noise reduction algorithm by a1ex.
